@@ -30,7 +30,8 @@ export default class Utils {
     }
 
     public getSapId() : string {
-        return "valeria.roortiz@gmail.com";
+        //return "valeria.roortiz@gmail.com";
+        return "riveramendezmauricio@gmail.com";
     }
 
     public async crud (action: string, object: JSONModel) : Promise<void | ODataListBinding> {

@@ -21,6 +21,6 @@ export default class Main extends BaseController {
     }
 
     public handleUrlPress (): void {
-        URLHelper.redirect("https://9ee7d481trial-dev-c24c313-2-approuter.cfapps.us10-001.hana.ondemand.com", false);
+        URLHelper.redirect("https://ae628c98trial-dev-proy-mrm-approuter.cfapps.us10-001.hana.ondemand.com/", false);        
     }
 }
