@@ -29,8 +29,7 @@ export default class Utils {
         this.router = (this.controller.getOwnerComponent() as UIComponent).getRouter() as Router;
     }
 
-    public getSapId() : string {
-        //return "valeria.roortiz@gmail.com";
+    public getSapId() : string {        
         return "riveramendezmauricio@gmail.com";
     }
 
